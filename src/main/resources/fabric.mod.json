@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "mindcraft_companion",
+  "version": "0.1.0",
+  "name": "Mindcraft Companion",
+  "description": "In-game setup and control GUI for Mindcraft/Mineflayer.",
+  "authors": ["HomeBrew"],
+  "environment": "client",
+  "entrypoints": {"client": ["com.homebrew.mindcraft.MindcraftCompanion"]},
+  "depends": {"fabricloader": ">=0.16.0", "minecraft": "1.21.11", "fabric-api": "*"}
+}
