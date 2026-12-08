@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "controlify-procon2",
+  "version": "${version}",
+  "name": "Controlify ProCon 2 Support",
+  "description": "Client-side Nintendo Switch 2 Pro Controller HID integration foundation for Controlify.",
+  "authors": ["HomeBrew"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.homebrew.controlifyprocon2.ControlifyProCon2"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "26.3.x" }
+}
